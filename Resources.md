@@ -6,12 +6,12 @@ It is not Kaldi, but information is useful
 - [ Understanding of Kaldi data prparadion (i.e. folders data/train,test,dict,lang etc.) ]( http://kaldi-asr.org/doc/data_prep.html ) 
 - [ Another Kaldi tutorial ]( https://www.eleanorchodroff.com/tutorial/kaldi/kaldi-intro.html ) with better descriptions
 - Background methods, algorithms, etc. to be able to understand what kaldi does.
--- MFCC (mel frequency cepstral coefficients) - this is used for feature creation
--- EM - Expectation–maximization
--- HMM - Hidden Markov Model
--- GMM - Gaussian Mixture Model
--- Language model
--- OpenFST (weighted finite-state transducers) - http://www.openfst.org
+  - MFCC (mel frequency cepstral coefficients) - this is used for feature creation
+  - EM - Expectation–maximization
+  - HMM - Hidden Markov Model
+  - GMM - Gaussian Mixture Model
+  - Language model
+  - OpenFST (weighted finite-state transducers) - http://www.openfst.org
 - [ Распознавание речи. Классический подход](http://www.machinelearning.ru/wiki/images/c/c3/Digital_Signal_Processing%2C_lecture_6.pdf )
 - [ Распознавание речи для чайников](https://habr.com/post/226143/ )
 - [ Kaldi notes](http://jrmeyer.github.io/asr/2016/02/01/Kaldi-notes.html)
